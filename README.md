@@ -400,26 +400,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📊 Example Output
-```bash
-$ ./health.sh
-=========================================
-[2024-12-08 14:30:45] Running health check...
-=========================================
-systemd is running
-NetworkManager is running
-bash is running
-docker.daemon is NOT running
-prometheus is NOT running
-istio is NOT running
-
-OK / usage: 12%
-
-Ok: /etc/passwd has correct permissions (644)
-Ok: /etc/shadow has correct permissions (640)
-
-✗ 1 check(s) FAILED - see details above
-=======================================
 ```
 
 ## 📸 Screenshots
