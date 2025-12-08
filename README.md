@@ -440,7 +440,7 @@ Ok: /etc/shadow has correct permissions (640)
 ![Desktop Notification](screenshots/Screenshot%20from%202025-12-08%2013-07-10.png)
 
 ### Slack Alert
-![Slack Alert](screenshots/slack-alert.png)
+![Slack Alert](screenshots/slack_alert.png)
 
 ### Log Output
 ![Log Output](screenshots/log-output.png)
