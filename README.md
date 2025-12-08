@@ -366,18 +366,6 @@ if [ "$num" -ge 10 ]; then  # Was 90
 
 Run script and verify alerts appear.
 
-## 📈 Future Enhancements
-
-- [ ] Configuration file support (`health_check.conf`)
-- [ ] Multiple disk partition monitoring
-- [ ] Smart alerting (suppress duplicate alerts)
-- [ ] Alert aggregation (summary reports)
-- [ ] Metrics export (Prometheus format)
-- [ ] Web dashboard for visualization
-- [ ] Email notification support
-- [ ] Custom check plugins system
-- [ ] Trend analysis and reporting
-- [ ] Integration with monitoring platforms (Datadog, New Relic)
 
 ## 🤝 Contributing
 
@@ -408,7 +396,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Ibrahim Cisse**
 
 - GitHub: [@ibraheemcisse](https://github.com/ibraheemcisse)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/ibraheemcisse)
+- LinkedIn: [ibraheemcisse](https://linkedin.com/in/ibraheemcisse)
 
 ---
 
