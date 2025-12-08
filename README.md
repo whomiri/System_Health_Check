@@ -407,18 +407,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Ibrahim Cisse**
 
-- Technical Support Engineer transitioning to SRE/DevOps
-- Preparing for CKA (Certified Kubernetes Administrator) certification
-- Building practical automation tools for real-world problems
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-
-## 🙏 Acknowledgments
-
-- Built as part of Linux/SRE learning journey
-- Inspired by real-world production monitoring needs
-- Thanks to the open-source community for tools and inspiration
-- Special thanks to mentors and peers for guidance
+- GitHub: [@ibraheemcisse](https://github.com/ibraheemcisse)
+- LinkedIn: [Your LinkedIn](https://linkedin.com/in/ibraheemcisse)
 
 ---
 
@@ -454,12 +444,6 @@ Ok: /etc/shadow has correct permissions (640)
 
 ### Log Output
 ![Log Output](screenshots/log-output.png)
-
----
-
-## 🌟 Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/system-health-monitor&type=Date)](https://star-history.com/#yourusername/system-health-monitor&Date)
 
 ---
 
