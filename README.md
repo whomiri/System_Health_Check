@@ -437,7 +437,7 @@ Ok: /etc/shadow has correct permissions (640)
 ## 📸 Screenshots
 
 ### Desktop Notification
-![Desktop Notification](screenshots/Screenshot from 2025-12-08 13-07-10.png)
+![Desktop Notification](screenshots/Screenshot%20from%202025-12-08%2013-07-10.png)
 
 ### Slack Alert
 ![Slack Alert](screenshots/slack-alert.png)
