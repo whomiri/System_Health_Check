@@ -400,21 +400,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-```
-
-## 📸 Screenshots
-
-### Desktop Notification
-![Desktop Notification](screenshots/Screenshot%20from%202025-12-08%2013-07-10.png)
-
-### Slack Alert
-![Slack Alert](screenshots/slack_alert.png)
-
-### Log Output
-![Log Output](screenshots/log-output.png)
-
----
-
 **⭐ If you found this helpful, please star the repository!**
 
 **💬 Questions or suggestions? Open an issue!**
